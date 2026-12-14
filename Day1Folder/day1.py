@@ -39,6 +39,11 @@
 # print("my favourite food is human " + food)
 ########################################################################
 # Task 6:
+def self_intro():
+    print("my name is toshan")
+# print("i am 12 years old")
+# print("The perse school")
+# print("i would save it in an account and invest half in trump's tarrifs")
 
 
 
