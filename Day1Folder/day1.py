@@ -16,8 +16,6 @@
 # print("The perse school")
 # print("i would save it in an account and invest half in trump's tarrifs")
 
-
-
 ########################################################################
 # Task 3:
 
