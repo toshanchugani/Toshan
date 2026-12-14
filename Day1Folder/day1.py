@@ -1,7 +1,6 @@
 # Write all your codes for Day 1 here.
 # COMMENT out the previous task before going on to the next task
-print("he
-llo from ")
+print("heloo  ")
 
 ########################################################################
 # Task 1:
