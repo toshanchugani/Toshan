@@ -45,7 +45,7 @@ def self_intro():
     print("The perse school")
     print("i would save it in an account and invest half in trump's tarrifs")
 
-
+self_intro
 
 ########################################################################
 # Task 7:
