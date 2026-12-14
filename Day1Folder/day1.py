@@ -23,7 +23,7 @@ animal1 = "warden"
 animal2 = "wither"
 animal3 = "Ender dragon"
 animal4 = "cow" 
-print("animal1,animal2,animal3,animal4")
+print(animal1,animal2,animal3,animal4)
 ########################################################################
 # Task 4:
 
