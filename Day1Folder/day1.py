@@ -22,9 +22,8 @@
 animal-1 = "warden"
 animal-2 = "wither"
 animal-3 = "Ender dragon"
-animal-4 = "cow" \
-"" \
-""
+animal-4 = "cow" 
+
 ########################################################################
 # Task 4:
 
