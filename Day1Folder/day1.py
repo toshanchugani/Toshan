@@ -20,8 +20,8 @@
 # Task 3:
 
 animal-1 = "tiger"
-animal-2 = "cow"
-animal-3 = ""
+animal-2 = ""
+animal-3 = "Ender dragon"
 ########################################################################
 # Task 4:
 
