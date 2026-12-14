@@ -23,7 +23,7 @@ animal-1 = "warden"
 animal-2 = "wither"
 animal-3 = "Ender dragon"
 animal-4 = "cow" 
-
+print("")
 ########################################################################
 # Task 4:
 
