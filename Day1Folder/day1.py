@@ -1,6 +1,7 @@
 # Write all your codes for Day 1 here.
 # COMMENT out the previous task before going on to the next task
-print("hello from day")
+print("he
+llo from ")
 
 ########################################################################
 # Task 1:
