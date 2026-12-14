@@ -35,7 +35,7 @@ print(n1+n2)
 # Task 5:
 name = "toshan"
 food = "cake"
-print()
+print(my name is )
 
 
 ########################################################################
