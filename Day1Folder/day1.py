@@ -1,8 +1,8 @@
 # Write all your codes for Day 1 here.
 # COMMENT out the previous task before going on to the next task
-print("hello steve!")
-print("my name is toshan")
-print("i like dinos")
+#print("hello steve!")
+#print("my name is toshan")
+#print("i like dinos")
 print("minecraft = fun")
 ########################################################################
 # Task 1:
