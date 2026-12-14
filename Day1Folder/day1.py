@@ -19,15 +19,15 @@
 ########################################################################
 # Task 3:
 
-animal1 = "warden"
-animal2 = "wither"
-animal3 = "Ender dragon"
-animal4 = "cow" 
-print(animal1,animal2,animal3,animal4)
+# animal1 = "warden"
+# animal2 = "wither"
+# animal3 = "Ender dragon"
+# animal4 = "cow" 
+# print(animal1,animal2,animal3,animal4)
 ########################################################################
 # Task 4:
 
-thing1 = 1
+n1 = 1
 thing2 = 56
 
 ########################################################################
