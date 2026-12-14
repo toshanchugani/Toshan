@@ -1,7 +1,7 @@
 # Write all your codes for Day 1 here.
 # COMMENT out the previous task before going on to the next task
 print("hello steve!")
-print("")
+print("i am a banana")
 ########################################################################
 # Task 1:
 
