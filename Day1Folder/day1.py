@@ -11,10 +11,10 @@
 
 ########################################################################
 # Task 2:
-print("my name is toshan")
-print("i am 12 years old")
-print("The perse school")
-print("i would save it in an account and invest half in trump's tarrifs")
+# print("my name is toshan")
+# print("i am 12 years old")
+# print("The perse school")
+# print("i would save it in an account and invest half in trump's tarrifs")
 
 
 
