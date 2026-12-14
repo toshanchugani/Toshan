@@ -33,10 +33,10 @@
 
 ########################################################################
 # Task 5:
-name = "toshan"
-food = "cake"
-print("my name is " + name)
-print("my favourite food is human " + food)
+# name = "toshan"
+# food = "cake"
+# print("my name is " + name)
+# print("my favourite food is human " + food)
 ########################################################################
 # Task 6:
 
