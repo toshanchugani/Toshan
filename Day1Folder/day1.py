@@ -36,8 +36,7 @@ print(n1+n2)
 name = "toshan"
 food = "cake"
 print("my name is " + name)
-
-
+print("")
 ########################################################################
 # Task 6:
 
