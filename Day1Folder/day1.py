@@ -3,7 +3,7 @@
 print("hello steve!")
 print("my name is toshan")
 print("i like dinos")
-print("my name is toshan")
+print("minecraft = fun")
 ########################################################################
 # Task 1:
 
