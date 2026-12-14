@@ -12,8 +12,8 @@
 ########################################################################
 # Task 2:
 print("my name is toshan")
-print("i am 12 ye")
-print("my name is toshan")
+print("i am 12 years old")
+print("")
 print("my name is toshan")
 
 
