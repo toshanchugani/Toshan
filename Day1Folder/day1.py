@@ -14,7 +14,7 @@
 print("my name is toshan")
 print("i am 12 years old")
 print("The perse school")
-print("i would save it in an a ")
+print("i would save it in an accoutn")
 
 
 
