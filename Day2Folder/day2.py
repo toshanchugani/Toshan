@@ -49,7 +49,9 @@ for i in range(50, 0, 1):
 
 ########################################################################
 # Additional exercises:
-floor = int
+floor = int(floor)
+
+print
 
 
 
