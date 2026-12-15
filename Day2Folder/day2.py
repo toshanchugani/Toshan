@@ -51,7 +51,10 @@ for i in range(50, 0, 1):
 # Additional exercises:
 floor = int(floor)
 
-print
+print(floor)
+
+for i in range(1, floor +1, 1):
+    print
 
 
 
