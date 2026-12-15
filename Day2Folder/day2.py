@@ -54,7 +54,7 @@ floor = int(floor)
 print(floor)
 
 for i in range(1, floor +1, 1):
-    print
+    print("Floor", i)
 
 
 
