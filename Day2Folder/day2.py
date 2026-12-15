@@ -15,7 +15,7 @@
 name = "toshan"
 
 for letter in name:
-    print(name)
+    print(letter)
 
 ########################################################################
 # Task 3:
