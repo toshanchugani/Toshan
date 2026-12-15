@@ -4,3 +4,62 @@
 
 
 ################## On Chat Commands Section #####################
+# function to tp agent to me
+def Teleport():
+    agent.teleport_to_player()
+    
+player.on_chat("tp",Teleport)
+def Forward(steps):
+    agent.move(FORWARD, steps)
+
+player.on_chat("fw",Forward)
+
+def Back(steps):
+    agent.move(BACK, steps)
+
+player.on_chat("back",Back)
+
+def Left(steps):
+    agent.move(LEFT, steps)
+
+player.on_chat("left",Left)
+
+def Right(steps):
+    agent.move(RIGHT, steps)
+
+player.on_chat("right",Right)
+
+def Down(steps):
+    agent.move(DOWN, steps)
+
+player.on_chat("down",Down)
+
+def Up(steps):
+    agent.move(UP, steps)
+
+player.on_chat("up",Up)
+
+def TurnLeft():
+    agent.turn(TurnDirection.Left)
+
+player.on_chat("turn left",TurnLeft)
+
+def TurnRight():
+    agent.turn(TurnDirection.Right)
+
+player.on_chat("turn right",TurnRight)
+
+def ObstacleCourse():
+    agent.move(FORWARD, 4)        
+    agent.move(LEFT, 4)
+    agent.move(FORWARD, 4)
+    agent.move(UP, 1)
+    agent.move(FORWARD, 1)
+    agent.move(UP, 1)
+    agent.move(FORWARD, 1)
+    agent.move(UP, 1)
+    agent.move(FORWARD, 2)
+    agent.move(DOWN, 1)
+    agent.move(DOWN, 1)
+    agent.move(DOWN, 1)
+player.on_chat("oc",ObstacleCourse)
