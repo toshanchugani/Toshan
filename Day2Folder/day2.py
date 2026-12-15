@@ -7,7 +7,7 @@
 
 for i in range(100):
     print("Welcome to jurassic world!")
-
+print(end)
 
 ########################################################################
 # Task 2:
