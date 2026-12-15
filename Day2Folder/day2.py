@@ -12,12 +12,12 @@
 ########################################################################
 # Task 2:
 
-name = "Technoblade"
+# name = "Technoblade"
 
-for letter in name:
-     print("give me a " + letter + "!")
-print("Who's the goat?")
-print(name + "!!!!")
+# for letter in name:
+#      print("give me a " + letter + "!")
+# print("Who's the goat?")
+# print(name + "!!!!")
 
 
 ########################################################################
