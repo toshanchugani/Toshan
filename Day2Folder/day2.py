@@ -12,7 +12,7 @@
 ########################################################################
 # Task 2:
 
-name = "toshan"
+name = "Toshan"
 
 for letter in name:
     print(letter)
