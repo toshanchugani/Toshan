@@ -56,7 +56,7 @@ print(floor)
 for i in range(1, floor +1, 1):
     print("Floor", i)
 
-print
+print("reached the top floor.")
 
 
 
