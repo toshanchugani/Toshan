@@ -15,12 +15,17 @@
 numpens = 1000000
 name = input("What is your name?")
 str(numpens)
-print("name + numpen")
+print("name +" is buying"+ numpens)
 
 
 ########################################################################
 # Task 3:
+num1 = input("Number 1": )
+num2 = input(Enter number 2:")
+total = int(num1) + int(num2)
 
+print(num1 + "" +num2 +"="+ str(total
+                                ))
 
 
 ########################################################################
