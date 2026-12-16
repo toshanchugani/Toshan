@@ -6,7 +6,7 @@ print("hello from day3")
 # Task 1:
 name  = input("What is your name?")
 title = input("What is your title?")
-command = 
+command = input("What do you command the peasants to do?")
 
 
 ########################################################################
