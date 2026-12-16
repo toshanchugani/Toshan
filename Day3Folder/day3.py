@@ -7,7 +7,7 @@ print("hello from day3")
 name  = input("What is your name?")
 title = input("What is your title?")
 command = input("What do you command the peasants to do?")
-print(title + name,")
+print(title + name,"commands the peasants to")
 
 
 ########################################################################
