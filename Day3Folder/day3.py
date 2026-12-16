@@ -14,7 +14,7 @@
 # Task 2:
 numpens = 1000000
 name = input("What is your name?")
-str(numpen)
+str(numpens)
 print("name + numpen")
 
 
